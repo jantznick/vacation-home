@@ -1,4 +1,4 @@
-FROM node:20-bookworm-slim
+FROM node:24-bookworm-slim
 
 # Chromium for YachtWorld (and other) Puppeteer fetches in production
 RUN apt-get update \
